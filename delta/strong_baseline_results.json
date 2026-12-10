@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-10",
+  "cpu": "AMD Ryzen AI 9 H 365",
+  "compiler": "GCC 15.2.0 -O3 -march=native -std=c++20",
+  "scope": "prepared flip-event lists; includes building/grouping and computation but excludes Git I/O and output allocation",
+  "first_pass_9_round_medians": [
+    {
+      "repo": "radare2",
+      "n": 22,
+      "d": 100,
+      "groups": 26,
+      "pairs": 231,
+      "scalar_us": 0.413602,
+      "avx512_us": 0.369938,
+      "delta_us": 0.099708,
+      "scalar_total_us": 1.09888,
+      "avx512_total_us": 1.05602,
+      "delta_total_us": 1.62461,
+      "equal": true
+    },
+    {
+      "repo": "yihe",
+      "n": 78,
+      "d": 2428,
+      "groups": 187,
+      "pairs": 3003,
+      "scalar_us": 8.8413,
+      "avx512_us": 9.07233,
+      "delta_us": 1.2938,
+      "scalar_total_us": 19.5948,
+      "avx512_total_us": 19.8287,
+      "delta_total_us": 30.4073,
+      "equal": true
+    }
+  ],
+  "second_pass_15_rotating_round_medians": [
+    {
+      "n": 22,
+      "d": 100,
+      "groups": 26,
+      "pairs": 231,
+      "reps": 1000,
+      "scalar_total_us": 1.22802,
+      "avx512_total_us": 1.22869,
+      "raw_delta_total_us": 0.161646,
+      "tree_delta_total_us": 1.68576,
+      "hash_delta_total_us": 1.43477,
+      "equal": true,
+      "repo": "radare2-pr27435-baseline",
+      "revision": "17467b7b9794ddc07fbab35cde2697cb7b515250",
+      "extraction_matches_snapshot": true
+    },
+    {
+      "n": 78,
+      "d": 2428,
+      "groups": 187,
+      "pairs": 3003,
+      "reps": 666,
+      "scalar_total_us": 20.8224,
+      "avx512_total_us": 20.2466,
+      "raw_delta_total_us": 3.55252,
+      "tree_delta_total_us": 31.6994,
+      "hash_delta_total_us": 19.3391,
+      "equal": true,
+      "repo": "yihe-commit-tail-20261128",
+      "revision": "234653c12a6c0ca9214ac2a5c417b45bafad5d5c",
+      "extraction_matches_snapshot": true
+    }
+  ],
+  "public_history": "two shallow jq clone attempts timed out; no public long-history result",
+  "status": "no established 10x end-to-end or SOTA advantage"
+}
