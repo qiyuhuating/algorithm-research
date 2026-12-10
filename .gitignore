@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+anchor-bench
+delta-bench
+*.o
+*.exe

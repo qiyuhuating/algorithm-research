@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "status": "historical measurements; not newly rerun during archive creation",
+  "anchor": {
+    "status": "frozen",
+    "v6_source": "anchor/anchor_v6.cpp",
+    "v6_reported_oracle_checks": 1500,
+    "v6_reported_max_synthetic_speedup": 208.02,
+    "raw_logs": "not recovered",
+    "star_original_vectors": false
+  },
+  "quotient": {
+    "status": "not selected",
+    "exhaustive_3x3": 512,
+    "source": "https://raw.githubusercontent.com/SudeshGowda/ml-100k-dataset/main/u.data",
+    "range": "bytes=0-131071",
+    "sha256_prefix": "7e9614defd5ba10d27ae84ac109fceacaf35ac4eafa59348ab4981f12656e539",
+    "original": [
+      351,
+      1156,
+      6703
+    ],
+    "core": [
+      342,
+      890,
+      6428
+    ],
+    "classes": [
+      342,
+      884
+    ],
+    "quotient_edges": 6416,
+    "baseline_layer_wedges": 37224,
+    "vp_scan_bound": 68244,
+    "quotient_layer_wedges": 37218
+  },
+  "delta": {
+    "status": "provisional",
+    "compiler": "g++ 15.2.0",
+    "flags": "-O3 -march=native -std=c++20",
+    "batches": 15,
+    "repetitions": 1000,
+    "timing_scope": "kernel only; medians; archived benchmark reconstructed with input validation and size-safe indexing",
+    "datasets": [
+      {
+        "repo": "qiyuhuating/radare2",
+        "first": "84f8b5dd50ceed892c44ff59b76e292ae4c05930",
+        "last": "17467b7b9794ddc07fbab35cde2697cb7b515250",
+        "versions": 22,
+        "universe": 5348,
+        "constant": 5248,
+        "variable": 100,
+        "events": 112,
+        "max_flips": 2,
+        "pairs": 231,
+        "bitset_words": 2,
+        "bitset_proxy": 693,
+        "delta_gram_tri_updates": 124,
+        "delta_gram_full_updates": 136,
+        "anchor_gram_tri_updates": 7352,
+        "delta_proxy": 489,
+        "proxy_ratio": 1.417,
+        "correct_pairs": 231,
+        "python_delta_ms": 0.109,
+        "python_bitset_ms": 0.023,
+        "checksum": "ffaf8eb61010c94b69cd42cb65e71d0eb1afe358b1e16030b808ad4cef199c80",
+        "flip_signatures": 26,
+        "weighted_words": 8,
+        "plain_bitset_us": 0.484625,
+        "weighted_bitset_us": 2.48376,
+        "delta_us": 0.292442,
+        "grouped_delta_us": 0.148931,
+        "all_pairs_equal": true
+      },
+      {
+        "repo": "qiyuhuating/yihe-health",
+        "first": "4772430f73866bccc0cb7a59d892b7fbc64d2704",
+        "last": "234653c12a6c0ca9214ac2a5c417b45bafad5d5c",
+        "versions": 78,
+        "universe": 2428,
+        "constant": 0,
+        "variable": 2428,
+        "events": 3270,
+        "max_flips": 4,
+        "pairs": 3003,
+        "bitset_words": 38,
+        "bitset_proxy": 117117,
+        "delta_gram_tri_updates": 4118,
+        "delta_gram_full_updates": 4966,
+        "anchor_gram_tri_updates": 1838227,
+        "delta_proxy": 10469,
+        "proxy_ratio": 11.187,
+        "correct_pairs": 3003,
+        "python_delta_ms": 0.848,
+        "python_bitset_ms": 0.384,
+        "checksum": "904923fe3528353f235d2d701b445bf0b56700af3440b4d020cd807664ea8120",
+        "flip_signatures": 187,
+        "weighted_words": 28,
+        "plain_bitset_us": 14.0144,
+        "weighted_bitset_us": 103.883,
+        "delta_us": 6.88691,
+        "grouped_delta_us": 2.1273,
+        "all_pairs_equal": true
+      }
+    ]
+  }
+}
