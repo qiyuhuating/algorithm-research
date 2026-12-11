@@ -1,0 +1,467 @@
+{
+  "sources": [
+    {
+      "dataset": "flights",
+      "blob": "769a34f3d0442be8f356651463fe925ad8b3759d",
+      "records": 10000,
+      "categories": 2585,
+      "window": 256
+    },
+    {
+      "dataset": "birdstrikes",
+      "blob": "1b8b190c9bc02ef7bcbfe5a8a70f61b1616d3f6c",
+      "records": 10000,
+      "categories": 679,
+      "window": 256
+    }
+  ],
+  "errors": [],
+  "results": [
+    {
+      "dataset": "flights",
+      "versions": 9745,
+      "features": 3345,
+      "events": 19474,
+      "queries": 1000,
+      "local": false,
+      "bitset_ms": 0.156387,
+      "mo_ms": 0.34248,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 2174,
+          "light_pairs": 1120,
+          "ms": 0.30013
+        },
+        {
+          "T": 4,
+          "heavy": 1448,
+          "light_pairs": 5278,
+          "ms": 0.401533
+        },
+        {
+          "T": 8,
+          "heavy": 685,
+          "light_pairs": 20194,
+          "ms": 0.677347
+        },
+        {
+          "T": 16,
+          "heavy": 126,
+          "light_pairs": 57608,
+          "ms": 0.993998
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "flights",
+      "versions": 9745,
+      "features": 3345,
+      "events": 19474,
+      "queries": 1000,
+      "local": true,
+      "bitset_ms": 0.134876,
+      "mo_ms": 0.12097,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 2174,
+          "light_pairs": 1120,
+          "ms": 0.30543
+        },
+        {
+          "T": 4,
+          "heavy": 1448,
+          "light_pairs": 5278,
+          "ms": 0.412663
+        },
+        {
+          "T": 8,
+          "heavy": 685,
+          "light_pairs": 20194,
+          "ms": 0.680813
+        },
+        {
+          "T": 16,
+          "heavy": 126,
+          "light_pairs": 57608,
+          "ms": 0.997564
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "flights",
+      "versions": 9745,
+      "features": 3345,
+      "events": 19474,
+      "queries": 10000,
+      "local": false,
+      "bitset_ms": 0.23147,
+      "mo_ms": 1.76486,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 2174,
+          "light_pairs": 1120,
+          "ms": 0.708837
+        },
+        {
+          "T": 4,
+          "heavy": 1448,
+          "light_pairs": 5278,
+          "ms": 0.8266
+        },
+        {
+          "T": 8,
+          "heavy": 685,
+          "light_pairs": 20194,
+          "ms": 1.05671
+        },
+        {
+          "T": 16,
+          "heavy": 126,
+          "light_pairs": 57608,
+          "ms": 1.39556
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "flights",
+      "versions": 9745,
+      "features": 3345,
+      "events": 19474,
+      "queries": 10000,
+      "local": true,
+      "bitset_ms": 0.239745,
+      "mo_ms": 1.05648,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 2174,
+          "light_pairs": 1120,
+          "ms": 0.699238
+        },
+        {
+          "T": 4,
+          "heavy": 1448,
+          "light_pairs": 5278,
+          "ms": 0.823294
+        },
+        {
+          "T": 8,
+          "heavy": 685,
+          "light_pairs": 20194,
+          "ms": 1.08151
+        },
+        {
+          "T": 16,
+          "heavy": 126,
+          "light_pairs": 57608,
+          "ms": 1.38487
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "flights",
+      "versions": 9745,
+      "features": 3345,
+      "events": 19474,
+      "queries": 100000,
+      "local": false,
+      "bitset_ms": 1.32009,
+      "mo_ms": 13.1849,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 2174,
+          "light_pairs": 1120,
+          "ms": 3.20793
+        },
+        {
+          "T": 4,
+          "heavy": 1448,
+          "light_pairs": 5278,
+          "ms": 3.15255
+        },
+        {
+          "T": 8,
+          "heavy": 685,
+          "light_pairs": 20194,
+          "ms": 3.34598
+        },
+        {
+          "T": 16,
+          "heavy": 126,
+          "light_pairs": 57608,
+          "ms": 3.48383
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "flights",
+      "versions": 9745,
+      "features": 3345,
+      "events": 19474,
+      "queries": 100000,
+      "local": true,
+      "bitset_ms": 1.2911,
+      "mo_ms": 10.6062,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 2174,
+          "light_pairs": 1120,
+          "ms": 3.18187
+        },
+        {
+          "T": 4,
+          "heavy": 1448,
+          "light_pairs": 5278,
+          "ms": 3.20627
+        },
+        {
+          "T": 8,
+          "heavy": 685,
+          "light_pairs": 20194,
+          "ms": 3.42864
+        },
+        {
+          "T": 16,
+          "heavy": 126,
+          "light_pairs": 57608,
+          "ms": 3.67348
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "birdstrikes",
+      "versions": 9745,
+      "features": 1678,
+      "events": 19274,
+      "queries": 1000,
+      "local": false,
+      "bitset_ms": 0.092616,
+      "mo_ms": 0.37382,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 1189,
+          "light_pairs": 452,
+          "ms": 0.208846
+        },
+        {
+          "T": 4,
+          "heavy": 924,
+          "light_pairs": 1976,
+          "ms": 0.237581
+        },
+        {
+          "T": 8,
+          "heavy": 675,
+          "light_pairs": 6897,
+          "ms": 0.330548
+        },
+        {
+          "T": 16,
+          "heavy": 433,
+          "light_pairs": 24806,
+          "ms": 0.585762
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "birdstrikes",
+      "versions": 9745,
+      "features": 1678,
+      "events": 19274,
+      "queries": 1000,
+      "local": true,
+      "bitset_ms": 0.092605,
+      "mo_ms": 0.123164,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 1189,
+          "light_pairs": 452,
+          "ms": 0.208085
+        },
+        {
+          "T": 4,
+          "heavy": 924,
+          "light_pairs": 1976,
+          "ms": 0.234546
+        },
+        {
+          "T": 8,
+          "heavy": 675,
+          "light_pairs": 6897,
+          "ms": 0.36333
+        },
+        {
+          "T": 16,
+          "heavy": 433,
+          "light_pairs": 24806,
+          "ms": 0.582686
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "birdstrikes",
+      "versions": 9745,
+      "features": 1678,
+      "events": 19274,
+      "queries": 10000,
+      "local": false,
+      "bitset_ms": 0.15791,
+      "mo_ms": 1.81191,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 1189,
+          "light_pairs": 452,
+          "ms": 0.585802
+        },
+        {
+          "T": 4,
+          "heavy": 924,
+          "light_pairs": 1976,
+          "ms": 0.612604
+        },
+        {
+          "T": 8,
+          "heavy": 675,
+          "light_pairs": 6897,
+          "ms": 0.711852
+        },
+        {
+          "T": 16,
+          "heavy": 433,
+          "light_pairs": 24806,
+          "ms": 0.965874
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "birdstrikes",
+      "versions": 9745,
+      "features": 1678,
+      "events": 19274,
+      "queries": 10000,
+      "local": true,
+      "bitset_ms": 0.159824,
+      "mo_ms": 1.05361,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 1189,
+          "light_pairs": 452,
+          "ms": 0.593096
+        },
+        {
+          "T": 4,
+          "heavy": 924,
+          "light_pairs": 1976,
+          "ms": 0.624095
+        },
+        {
+          "T": 8,
+          "heavy": 675,
+          "light_pairs": 6897,
+          "ms": 0.714567
+        },
+        {
+          "T": 16,
+          "heavy": 433,
+          "light_pairs": 24806,
+          "ms": 0.9478
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "birdstrikes",
+      "versions": 9745,
+      "features": 1678,
+      "events": 19274,
+      "queries": 100000,
+      "local": false,
+      "bitset_ms": 0.82184,
+      "mo_ms": 13.0831,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 1189,
+          "light_pairs": 452,
+          "ms": 2.89822
+        },
+        {
+          "T": 4,
+          "heavy": 924,
+          "light_pairs": 1976,
+          "ms": 2.83219
+        },
+        {
+          "T": 8,
+          "heavy": 675,
+          "light_pairs": 6897,
+          "ms": 2.88758
+        },
+        {
+          "T": 16,
+          "heavy": 433,
+          "light_pairs": 24806,
+          "ms": 3.10335
+        }
+      ],
+      "equal": true
+    },
+    {
+      "dataset": "birdstrikes",
+      "versions": 9745,
+      "features": 1678,
+      "events": 19274,
+      "queries": 100000,
+      "local": true,
+      "bitset_ms": 0.831669,
+      "mo_ms": 10.4205,
+      "sweep": [
+        {
+          "T": 2,
+          "heavy": 1189,
+          "light_pairs": 452,
+          "ms": 2.95395
+        },
+        {
+          "T": 4,
+          "heavy": 924,
+          "light_pairs": 1976,
+          "ms": 2.95342
+        },
+        {
+          "T": 8,
+          "heavy": 675,
+          "light_pairs": 6897,
+          "ms": 2.97592
+        },
+        {
+          "T": 16,
+          "heavy": 433,
+          "light_pairs": 24806,
+          "ms": 3.22266
+        }
+      ],
+      "equal": true
+    }
+  ],
+  "scope": "prepared flip-event input and query pairs; includes each algorithm-specific preprocessing and query processing; preallocated output; five rotated rounds, median; single thread; synthetic query workloads on real event histories",
+  "compiler": "GCC -O3 -march=native -std=c++20"
+}
