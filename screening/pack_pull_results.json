@@ -1,0 +1,120 @@
+{
+  "results": [
+    {
+      "pack_sha256": "8402671cd34c6810d1c7be173f3309a80895bcc65c2f536d4070e2cedb2d4240",
+      "packed_bytes": 1353319,
+      "blob_objects": 427,
+      "delta_blob_objects": 24,
+      "inflated_blob_instruction_and_base_bytes": 4142042,
+      "copy_commands": 1680,
+      "literal_commands": 918,
+      "counts": {
+        "bytes": 4823505,
+        "newlines": 175737,
+        "nuls": 1361
+      },
+      "parse_ms": 21.691041998565197,
+      "materialize_ms": 1.7679290031082928,
+      "reverse_ms": 5.292607002047589,
+      "materialized_delta_bytes": 713862,
+      "cached_logical_bytes_peak": 152271,
+      "literal_and_base_bytes_scanned": 4133762,
+      "interval_fragments": 9147,
+      "processed_endpoints": 7108,
+      "pending_unique_endpoints_peak": 1393,
+      "all_blob_sha1_verified": true,
+      "equal": true,
+      "repo": "jqlang/jq",
+      "pack": "pack-7d390e7dc9b2ce11eb4bc94afcb266a3701e0fd1.pack"
+    },
+    {
+      "pack_sha256": "8ee93ffcec50e41d709080545e2b785106b43460eb0e5a0de56b53073ea4ea62",
+      "packed_bytes": 3089308,
+      "blob_objects": 583,
+      "delta_blob_objects": 313,
+      "inflated_blob_instruction_and_base_bytes": 11032791,
+      "copy_commands": 2216,
+      "literal_commands": 598,
+      "counts": {
+        "bytes": 26772475,
+        "newlines": 903252,
+        "nuls": 0
+      },
+      "parse_ms": 53.291756001272006,
+      "materialize_ms": 8.56248999843956,
+      "reverse_ms": 6.402379000064684,
+      "materialized_delta_bytes": 15772695,
+      "cached_logical_bytes_peak": 3053885,
+      "literal_and_base_bytes_scanned": 11021489,
+      "interval_fragments": 6841,
+      "processed_endpoints": 4941,
+      "pending_unique_endpoints_peak": 565,
+      "all_blob_sha1_verified": true,
+      "equal": true,
+      "repo": "radareorg/radare2",
+      "pack": "pack-0a9c33d4037f6b83f7ad2be5196ca3cb0a7c9f6d.pack"
+    },
+    {
+      "pack_sha256": "a7557b28a50938baf554ead43a9dc84b6d4b40f4ba562356625cc3700f987128",
+      "packed_bytes": 14034193,
+      "blob_objects": 5255,
+      "delta_blob_objects": 373,
+      "inflated_blob_instruction_and_base_bytes": 75770960,
+      "copy_commands": 30065,
+      "literal_commands": 20851,
+      "counts": {
+        "bytes": 76739279,
+        "newlines": 1884172,
+        "nuls": 19072
+      },
+      "parse_ms": 283.0378189973999,
+      "materialize_ms": 28.387659000145504,
+      "reverse_ms": 56.47981799847912,
+      "materialized_delta_bytes": 1484825,
+      "cached_logical_bytes_peak": 516295,
+      "literal_and_base_bytes_scanned": 75611740,
+      "interval_fragments": 90526,
+      "processed_endpoints": 45579,
+      "pending_unique_endpoints_peak": 17791,
+      "all_blob_sha1_verified": true,
+      "equal": true,
+      "repo": "radareorg/radare2",
+      "pack": "pack-323711301b40ab5f5e1d25635073dc56ad8b958a.pack"
+    },
+    {
+      "pack_sha256": "f372218d875e38cd5b0a1e2e5dbd14be3ba3b91a512a48faeadd97d44a3c6bed",
+      "packed_bytes": 1057156,
+      "blob_objects": 112,
+      "delta_blob_objects": 63,
+      "inflated_blob_instruction_and_base_bytes": 4367376,
+      "copy_commands": 610,
+      "literal_commands": 203,
+      "counts": {
+        "bytes": 9676302,
+        "newlines": 304237,
+        "nuls": 0
+      },
+      "parse_ms": 15.537497998593608,
+      "materialize_ms": 3.031517000636086,
+      "reverse_ms": 1.938558001711499,
+      "materialized_delta_bytes": 5319492,
+      "cached_logical_bytes_peak": 2127011,
+      "literal_and_base_bytes_scanned": 4364345,
+      "interval_fragments": 1719,
+      "processed_endpoints": 1097,
+      "pending_unique_endpoints_peak": 124,
+      "all_blob_sha1_verified": true,
+      "equal": true,
+      "repo": "radareorg/radare2",
+      "pack": "pack-f0f20f69c0186b52d4ca12fb2f7626824cd46030.pack"
+    }
+  ],
+  "excluded": [
+    {
+      "repo": "duckdb/duckdb",
+      "pack": "pack-f9516616e139dc706f109f87acc4a53201463f99.pack",
+      "reason": "initial 32 MiB packed input limit"
+    }
+  ],
+  "scope": "Existing local Git pack files associated with public upstream repositories; each pack is measured independently, including all blob objects in that pack (not a deduplicated repository or snapshot); public provenance of every object and independent availability of byte-identical packs not established. Exact reconstructed SHA-1 checked for each blob. Common zlib inflation/parsing measured separately; both Python kernels use bytes.count (native C) for newline and NUL predicates. Five rotated passes, median. Logical scan proxy counts distinct source bytes visited per predicate, not hardware traffic. No RSS or allocator peak measured; pending endpoints and cached logical bytes are different proxies. No source bytes or object IDs beyond pack names/hashes published. 32 MiB packed input cap, no new files."
+}
