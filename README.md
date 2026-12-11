@@ -10,6 +10,8 @@ Falsification-first research on exact algorithms. Research records as of 2026-12
 | PARITY-RANGE | Frozen / not selected | Corrected native experiments on three public traces; local-query hybrid reached 15x over a version-checkpoint baseline, but not over direct local scanning; no general advantage or novelty established |
 | Incremental BCH decoding | Not selected | 8 nonempty public Git-tree differences; doubling schedule reduced BM field-operation proxy by only 1.38–1.52x; prior work already covers incremental decoding |
 
+| Reference-row triangle aggregation | Not selected | Stanford graph: 11,329,473 triangles exactly; sorted delta halves neighbor visits but is 2.20x slower than forward marking |
+
 ## Reproduce
 
 - ANCHOR-Δ: `g++ -O3 -std=c++20 -mavx2 -ffp-contract=off anchor/anchor_v6.cpp -o anchor-bench` (Boost headers required; no fast-math). Run `./anchor-bench 100000`. The source is archived unchanged, not revalidated in this upload.
@@ -17,6 +19,8 @@ Falsification-first research on exact algorithms. Research records as of 2026-12
 - DELTA-GRAM: `g++ -O3 -march=native -std=c++20 delta/bench.cpp -o delta-bench`. Run `python3 delta/extract.py /path/to/repository REV LIMIT | ./delta-bench`. Exact historical revisions are in the results record.
 - PARITY-RANGE: see parity/ONLINE.md, parity/PERSISTENT.md and parity/EVENT_BLOCKS.md. The exact event transform and pinned public data are documented in parity/extract_rolling.py and parity/online_results.json. Native code uses GCC 15+, AVX-512 VPOPCNTDQ and prepared query inputs. See [encoding correction](parity/CORRECTION.md) and corrected_results.json before interpreting previous measurements.
 - Incremental BCH decoding: `python3 screening/incremental_bm.py screening/incremental_bm_results.json` (authenticated `gh` required); see [screening note](screening/INCREMENTAL_BM.md).
+
+- Reference-row triangle aggregation: compile `screening/reference_join.cpp` or `screening/reference_order.cpp` with `g++ -O3 -march=native -std=c++20`; pipe the output of `python3 screening/reference_join_reproduce.py flights` or `stanford` to the executable (authenticated `gh` required). See [ordering ablation](screening/REFERENCE_ORDER.md).
 
 See [research notes](RESEARCH.md) and [recorded measurements](results.json). No raw repository contents or rating records are uploaded. Original ANCHOR-Δ V1–V7.2 logs and other versions were not recovered; only the V6 source and historical summary are included. No STAR original-vector experiment or SOTA comparison has been completed.
 
