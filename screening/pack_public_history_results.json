@@ -1,0 +1,179 @@
+{
+  "git_version": "git version 2.53.0",
+  "sources": [
+    {
+      "repo": "git/git",
+      "path": "builtin/pack-objects.c",
+      "objects": [
+        {
+          "commit": "fe7f01b1481f8a9c2fc6823db8d5753227bc19e6",
+          "blob": "87c3102e62240478034e563ecc0346f35efa26a4",
+          "size": 155161
+        },
+        {
+          "commit": "3e4b508eb75ec6f52370ff15b2664a669e3a0334",
+          "blob": "24203b5359ae899c0301c9ec51bd5e68c28f4511",
+          "size": 153572
+        },
+        {
+          "commit": "87c2c94614ababf4493716a14bbdbf1c58765cd5",
+          "blob": "35b1a96dc444518afd2d50f85e66f62904ce201d",
+          "size": 153904
+        },
+        {
+          "commit": "cbfd4cb86f78054a0b824b86f058240c162612e0",
+          "blob": "ca3a891dfbce3e23ff6be66ad4ca49ec4c6382b8",
+          "size": 153598
+        },
+        {
+          "commit": "45b1324139d0428348a15ac09fd58f47f9435476",
+          "blob": "070659b6ed97f28f7f0102fd1570373b962bfed2",
+          "size": 153984
+        },
+        {
+          "commit": "0ad7b239b236282c631cf0541578078c8c422742",
+          "blob": "fb603059a9244433157cc2ffb391282bd76ee11d",
+          "size": 155519
+        },
+        {
+          "commit": "9607d0115d0edf32698ae395163f77e67341794f",
+          "blob": "a553064fcce0f18fe8f91ec62b3576243baad32a",
+          "size": 154175
+        },
+        {
+          "commit": "1137fddf4079a49c28b7735f4216e02737257cf0",
+          "blob": "af9390a46b9a69a72955941c2659bbcf0e4bf20e",
+          "size": 153930
+        },
+        {
+          "commit": "61d89f5acf6b36b8da9211699a22a9e25ce52d09",
+          "blob": "708b719f403b96db535862438c0ef1e18153db7d",
+          "size": 153913
+        },
+        {
+          "commit": "6e75a57d1be49e62371149c07b72a3426edc490f",
+          "blob": "65c2ad9a862d16a2b633737dcb2275e53709d0a1",
+          "size": 153786
+        },
+        {
+          "commit": "8b92a9cf4f3863d321fcb1ac0b7a2fae84328583",
+          "blob": "2cad5b5a16f15e045ec1ff2c85c90c288ba3cd45",
+          "size": 153579
+        },
+        {
+          "commit": "6e6f4b582c51cb4e9dab3c98529017871d23311f",
+          "blob": "8ce3d0045a196ea9a3e1545021dcd3bf3bbce387",
+          "size": 153678
+        }
+      ],
+      "pack_sha256": "5efe82801142446b6db7aa7a49e2eae7413dbf6552f4a53fd94b7e96f606aecd"
+    },
+    {
+      "repo": "jqlang/jq",
+      "path": "src/jv.c",
+      "objects": [
+        {
+          "commit": "7b8d48411eb347d81bb85f1819d1093d4dee9ca3",
+          "blob": "8e6a0da81415278ac7ca8531c463e1f44c4909ff",
+          "size": 58051
+        },
+        {
+          "commit": "82c09066b133b9454fba45ce26bd58df317024cc",
+          "blob": "c185e0797338d3ccc0c188b7e5be63749cc10e04",
+          "size": 58032
+        },
+        {
+          "commit": "0563cba6a30c887a9dd383a72053d40a173bfc9d",
+          "blob": "153f5bfc147599d1b74dde7b1b15a1b019d25515",
+          "size": 57944
+        },
+        {
+          "commit": "629622d099fa7b623a06703848642ff032ab0708",
+          "blob": "c0e4396bb2d92b94ddf0be14f8eaf15f76e3e4b7",
+          "size": 57813
+        },
+        {
+          "commit": "0777ba33fc206f05967851b2231e6c4091e07a76",
+          "blob": "de7fe99878335bc2ceb1272141c50c63eda30842",
+          "size": 57756
+        },
+        {
+          "commit": "2b0e51cfb1cc8b6608c0caf4aab299944317a99f",
+          "blob": "4cddc5a6594e9cb6fd5b393a3dba97ba398dcb11",
+          "size": 58057
+        },
+        {
+          "commit": "afa23a53cde43cbd7d6e5d91ae759e342d518de6",
+          "blob": "930fb6fb6882a1b1d221207fc120d41198b5ebd0",
+          "size": 57917
+        },
+        {
+          "commit": "32580f5d83f4321588a1ebf8e3893f7fbecefe4e",
+          "blob": "76d2bf82fb62f9436dc134d86fae2ee26168ba58",
+          "size": 57927
+        },
+        {
+          "commit": "46d1da30944ce93dd671ac72b6513fc0eb747837",
+          "blob": "48a63e6e55cacc3b3ad316586469605c6978a805",
+          "size": 57720
+        },
+        {
+          "commit": "7122866869960b55cea3646bc91334ef55787831",
+          "blob": "bcd7c9b5b0ecf0fce19dedbc5e72e1601e63c8f3",
+          "size": 57628
+        },
+        {
+          "commit": "9761ceb7d6cc48c16b25f0ab1baaef0e701927e4",
+          "blob": "074ee310c51b715f2247e258261bd92f78517ed9",
+          "size": 56965
+        },
+        {
+          "commit": "532ccea6080ed6758f39fe9f6208a44b665023d2",
+          "blob": "84fafef66621a96f90bedc1f039e1f610c537876",
+          "size": 56894
+        }
+      ],
+      "pack_sha256": "b3c427b5a01248db08263f87cc03dcaa9eca37d5379ac2dba915023f458b71ae"
+    }
+  ],
+  "results": [
+    {
+      "pack_sha256": "5efe82801142446b6db7aa7a49e2eae7413dbf6552f4a53fd94b7e96f606aecd",
+      "packed_bytes": 44037,
+      "blobs": 12,
+      "expanded_bytes": 1848799,
+      "parse_ms": 7.382339001196669,
+      "materialize_ms": 0.6574949984496925,
+      "prefix_ms": 0.3123070018773433,
+      "all_per_blob_counts_equal": true,
+      "prefix_endpoints": 818,
+      "copy_commands": 234,
+      "depth": 6,
+      "endpoint_bound": 3300,
+      "literal_base_bytes_scanned": 156459,
+      "peak_cached_rank_pairs": 425,
+      "repo": "git/git",
+      "path": "builtin/pack-objects.c"
+    },
+    {
+      "pack_sha256": "b3c427b5a01248db08263f87cc03dcaa9eca37d5379ac2dba915023f458b71ae",
+      "packed_bytes": 15944,
+      "blobs": 12,
+      "expanded_bytes": 692704,
+      "parse_ms": 7.540806996985339,
+      "materialize_ms": 0.21948299763607793,
+      "prefix_ms": 0.13062500147498213,
+      "all_per_blob_counts_equal": true,
+      "prefix_endpoints": 407,
+      "copy_commands": 98,
+      "depth": 5,
+      "endpoint_bound": 1200,
+      "literal_base_bytes_scanned": 58935,
+      "peak_cached_rank_pairs": 227,
+      "repo": "jqlang/jq",
+      "path": "src/jv.c"
+    }
+  ],
+  "pack_parameters": "git pack-objects --window=50 --depth=50 --threads=1 --compression=6; sorted unique blob OIDs; SHA-1 object format",
+  "scope": "Constructed high-repetition packs from exact public file revisions, not naturally occurring repository packs. All source blobs hash-verified against GitHub. Every per-blob rank pair compared against direct reconstruction; kernel timings use seven rotated Python passes. No native comparison; no RSS. Exact pack identity may depend on Git/zlib version. Public sources pinned by commit and blob SHA."
+}
