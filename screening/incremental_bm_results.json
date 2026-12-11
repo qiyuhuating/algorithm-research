@@ -1,0 +1,391 @@
+{
+  "results": [
+    {
+      "repo": "bitcoin-core/minisketch",
+      "revisions": [
+        "d44dca4e3f64a8db6335e444fdbb6da2d15a028b",
+        "fe2c88a4fd8b8d57f0f947d77b44eb4b96448800"
+      ],
+      "trees": [
+        "d44dca4e3f64a8db6335e444fdbb6da2d15a028b",
+        "fe2c88a4fd8b8d57f0f947d77b44eb4b96448800"
+      ],
+      "set_sizes": [
+        61,
+        61
+      ],
+      "difference": 8,
+      "schedules": {
+        "step_1": {
+          "rounds": 8,
+          "final_capacity": 8,
+          "restart_field_ops": 332,
+          "resume_field_ops": 101,
+          "ratio": 3.28713
+        },
+        "step_4": {
+          "rounds": 2,
+          "final_capacity": 8,
+          "restart_field_ops": 128,
+          "resume_field_ops": 101,
+          "ratio": 1.26733
+        },
+        "step_16": {
+          "rounds": 1,
+          "final_capacity": 16,
+          "restart_field_ops": 229,
+          "resume_field_ops": 229,
+          "ratio": 1.0
+        },
+        "doubling": {
+          "rounds": 4,
+          "final_capacity": 8,
+          "restart_field_ops": 139,
+          "resume_field_ops": 101,
+          "ratio": 1.37624
+        }
+      }
+    },
+    {
+      "repo": "bitcoin-core/minisketch",
+      "revisions": [
+        "d44dca4e3f64a8db6335e444fdbb6da2d15a028b",
+        "15c2d13b60ed20823d9ed41f3a786261709ad947"
+      ],
+      "trees": [
+        "d44dca4e3f64a8db6335e444fdbb6da2d15a028b",
+        "15c2d13b60ed20823d9ed41f3a786261709ad947"
+      ],
+      "set_sizes": [
+        61,
+        56
+      ],
+      "difference": 25,
+      "schedules": {
+        "step_1": {
+          "rounds": 25,
+          "final_capacity": 25,
+          "restart_field_ops": 8475,
+          "resume_field_ops": 951,
+          "ratio": 8.91167
+        },
+        "step_4": {
+          "rounds": 7,
+          "final_capacity": 28,
+          "restart_field_ops": 3333,
+          "resume_field_ops": 1101,
+          "ratio": 3.02725
+        },
+        "step_16": {
+          "rounds": 2,
+          "final_capacity": 32,
+          "restart_field_ops": 1694,
+          "resume_field_ops": 1301,
+          "ratio": 1.30208
+        },
+        "doubling": {
+          "rounds": 6,
+          "final_capacity": 32,
+          "restart_field_ops": 1833,
+          "resume_field_ops": 1301,
+          "ratio": 1.40892
+        }
+      }
+    },
+    {
+      "repo": "RoaringBitmap/CRoaring",
+      "revisions": [
+        "f6f57182bdb7d2815e42e9b36a73a25b5e946937",
+        "e423524d75bc8636220adcd841abdd059cdf1e53"
+      ],
+      "trees": [
+        "f6f57182bdb7d2815e42e9b36a73a25b5e946937",
+        "e423524d75bc8636220adcd841abdd059cdf1e53"
+      ],
+      "set_sizes": [
+        2011,
+        2011
+      ],
+      "difference": 6,
+      "schedules": {
+        "step_1": {
+          "rounds": 6,
+          "final_capacity": 6,
+          "restart_field_ops": 153,
+          "resume_field_ops": 58,
+          "ratio": 2.63793
+        },
+        "step_4": {
+          "rounds": 2,
+          "final_capacity": 8,
+          "restart_field_ops": 109,
+          "resume_field_ops": 82,
+          "ratio": 1.32927
+        },
+        "step_16": {
+          "rounds": 1,
+          "final_capacity": 16,
+          "restart_field_ops": 178,
+          "resume_field_ops": 178,
+          "ratio": 1.0
+        },
+        "doubling": {
+          "rounds": 4,
+          "final_capacity": 8,
+          "restart_field_ops": 120,
+          "resume_field_ops": 82,
+          "ratio": 1.46341
+        }
+      }
+    },
+    {
+      "repo": "RoaringBitmap/CRoaring",
+      "revisions": [
+        "f6f57182bdb7d2815e42e9b36a73a25b5e946937",
+        "a475f9109902b7a2f1982459279515f372b51a0c"
+      ],
+      "trees": [
+        "f6f57182bdb7d2815e42e9b36a73a25b5e946937",
+        "a475f9109902b7a2f1982459279515f372b51a0c"
+      ],
+      "set_sizes": [
+        2011,
+        2011
+      ],
+      "difference": 12,
+      "schedules": {
+        "step_1": {
+          "rounds": 12,
+          "final_capacity": 12,
+          "restart_field_ops": 1026,
+          "resume_field_ops": 223,
+          "ratio": 4.6009
+        },
+        "step_4": {
+          "rounds": 3,
+          "final_capacity": 12,
+          "restart_field_ops": 351,
+          "resume_field_ops": 223,
+          "ratio": 1.57399
+        },
+        "step_16": {
+          "rounds": 1,
+          "final_capacity": 16,
+          "restart_field_ops": 319,
+          "resume_field_ops": 319,
+          "ratio": 1.0
+        },
+        "doubling": {
+          "rounds": 5,
+          "final_capacity": 16,
+          "restart_field_ops": 458,
+          "resume_field_ops": 319,
+          "ratio": 1.43574
+        }
+      }
+    },
+    {
+      "repo": "RoaringBitmap/CRoaring",
+      "revisions": [
+        "f6f57182bdb7d2815e42e9b36a73a25b5e946937",
+        "1d466abb511c9f0ae4447ffb1618deceb73f2626"
+      ],
+      "trees": [
+        "f6f57182bdb7d2815e42e9b36a73a25b5e946937",
+        "1d466abb511c9f0ae4447ffb1618deceb73f2626"
+      ],
+      "set_sizes": [
+        2011,
+        2011
+      ],
+      "difference": 44,
+      "schedules": {
+        "step_1": {
+          "rounds": 44,
+          "final_capacity": 44,
+          "restart_field_ops": 44380,
+          "resume_field_ops": 2922,
+          "ratio": 15.18823
+        },
+        "step_4": {
+          "rounds": 11,
+          "final_capacity": 44,
+          "restart_field_ops": 12232,
+          "resume_field_ops": 2922,
+          "ratio": 4.18617
+        },
+        "step_16": {
+          "rounds": 3,
+          "final_capacity": 48,
+          "restart_field_ops": 5210,
+          "resume_field_ops": 3274,
+          "ratio": 1.59133
+        },
+        "doubling": {
+          "rounds": 7,
+          "final_capacity": 64,
+          "restart_field_ops": 6741,
+          "resume_field_ops": 4682,
+          "ratio": 1.43977
+        }
+      }
+    },
+    {
+      "repo": "vega/vega-datasets",
+      "revisions": [
+        "664c6e41292e9f0338f2f56f19c251e5766d0c3f",
+        "d2ca5ae09aa1edac17a005840f190e7cc9e9518e"
+      ],
+      "trees": [
+        "664c6e41292e9f0338f2f56f19c251e5766d0c3f",
+        "d2ca5ae09aa1edac17a005840f190e7cc9e9518e"
+      ],
+      "set_sizes": [
+        252,
+        252
+      ],
+      "difference": 2,
+      "schedules": {
+        "step_1": {
+          "rounds": 2,
+          "final_capacity": 2,
+          "restart_field_ops": 11,
+          "resume_field_ops": 8,
+          "ratio": 1.375
+        },
+        "step_4": {
+          "rounds": 1,
+          "final_capacity": 4,
+          "restart_field_ops": 16,
+          "resume_field_ops": 16,
+          "ratio": 1.0
+        },
+        "step_16": {
+          "rounds": 1,
+          "final_capacity": 16,
+          "restart_field_ops": 64,
+          "resume_field_ops": 64,
+          "ratio": 1.0
+        },
+        "doubling": {
+          "rounds": 2,
+          "final_capacity": 2,
+          "restart_field_ops": 11,
+          "resume_field_ops": 8,
+          "ratio": 1.375
+        }
+      }
+    },
+    {
+      "repo": "vega/vega-datasets",
+      "revisions": [
+        "664c6e41292e9f0338f2f56f19c251e5766d0c3f",
+        "91658064e86cb07b546cbb9382aea46d1e473d6d"
+      ],
+      "trees": [
+        "664c6e41292e9f0338f2f56f19c251e5766d0c3f",
+        "91658064e86cb07b546cbb9382aea46d1e473d6d"
+      ],
+      "set_sizes": [
+        252,
+        252
+      ],
+      "difference": 36,
+      "schedules": {
+        "step_1": {
+          "rounds": 36,
+          "final_capacity": 36,
+          "restart_field_ops": 24678,
+          "resume_field_ops": 1963,
+          "ratio": 12.57157
+        },
+        "step_4": {
+          "rounds": 9,
+          "final_capacity": 36,
+          "restart_field_ops": 6939,
+          "resume_field_ops": 1963,
+          "ratio": 3.5349
+        },
+        "step_16": {
+          "rounds": 3,
+          "final_capacity": 48,
+          "restart_field_ops": 4773,
+          "resume_field_ops": 2827,
+          "ratio": 1.68836
+        },
+        "doubling": {
+          "rounds": 7,
+          "final_capacity": 64,
+          "restart_field_ops": 6064,
+          "resume_field_ops": 3979,
+          "ratio": 1.524
+        }
+      }
+    },
+    {
+      "repo": "vega/vega-datasets",
+      "revisions": [
+        "664c6e41292e9f0338f2f56f19c251e5766d0c3f",
+        "8054e1e575604b4df5684c26459f9e2f7c154569"
+      ],
+      "trees": [
+        "664c6e41292e9f0338f2f56f19c251e5766d0c3f",
+        "8054e1e575604b4df5684c26459f9e2f7c154569"
+      ],
+      "set_sizes": [
+        252,
+        126
+      ],
+      "difference": 182,
+      "schedules": {
+        "step_1": {
+          "rounds": 182,
+          "final_capacity": 182,
+          "restart_field_ops": 2945147,
+          "resume_field_ops": 48074,
+          "ratio": 61.26278
+        },
+        "step_4": {
+          "rounds": 46,
+          "final_capacity": 184,
+          "restart_field_ops": 778972,
+          "resume_field_ops": 48802,
+          "ratio": 15.96189
+        },
+        "step_16": {
+          "rounds": 12,
+          "final_capacity": 192,
+          "restart_field_ops": 239831,
+          "resume_field_ops": 51714,
+          "ratio": 4.63764
+        },
+        "doubling": {
+          "rounds": 9,
+          "final_capacity": 256,
+          "restart_field_ops": 106299,
+          "resume_field_ops": 75010,
+          "ratio": 1.41713
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "repo": "bitcoin-core/minisketch",
+      "revisions": [
+        "d44dca4e3f64a8db6335e444fdbb6da2d15a028b",
+        "75488667cddc27ad74035ddcf05b42af132f46bb"
+      ],
+      "trees": [
+        "d44dca4e3f64a8db6335e444fdbb6da2d15a028b",
+        "75488667cddc27ad74035ddcf05b42af132f46bb"
+      ],
+      "set_sizes": [
+        61,
+        61
+      ],
+      "difference": 0
+    }
+  ],
+  "definition": "Real public repository file snapshots at pinned commit and tree hashes. Features (path,blob ID); dense nonzero GF(2^16) IDs assigned to exact union, not a distributed identifier protocol. Difference sizes determine final capacities only for offline screening. Field-op proxy counts multiplication and division equally, not wall time. Restart work is computed by summing deterministic prefix work, with first and last prefixes explicitly independently re-executed; no Minisketch root-finding or protocol verification timing. All final locator polynomials have correct degree and vanish on all exact difference roots."
+}
