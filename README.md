@@ -1,6 +1,6 @@
 # Algorithm Research
 
-Falsification-first research on exact algorithms. Research records as of 2026-12-11. This is an exploratory archive, not a claim of state-of-the-art performance.
+Falsification-first research on exact algorithms. Research records through 2026-12-12. This is an exploratory archive, not a claim of state-of-the-art performance.
 
 | Candidate | Status | Evidence |
 |---|---|---|
@@ -9,8 +9,9 @@ Falsification-first research on exact algorithms. Research records as of 2026-12
 | DELTA-GRAM | Provisional | Exact all-pairs version distances; 3,234/3,234 real-history pair checks; up to 6.59x native kernel speedup over scalar bitset baseline |
 | PARITY-RANGE | Frozen / not selected | Corrected native experiments on three public traces; local-query hybrid reached 15x over a version-checkpoint baseline, but not over direct local scanning; no general advantage or novelty established |
 | Incremental BCH decoding | Not selected | 8 nonempty public Git-tree differences; doubling schedule reduced BM field-operation proxy by only 1.38–1.52x; prior work already covers incremental decoding |
-
 | Reference-row triangle aggregation | Not selected | Stanford graph: 11,329,473 triangles exactly; sorted delta halves neighbor visits but is 2.20x slower than forward marking |
+
+| PACK-PULL / PACK-PREFIX | Hold | 6,401 exact per-blob checks including 24 pinned public file versions; bounded endpoint closure; up to 11.82x fewer scanned bytes but only 2.11x Python kernel speedup |
 
 ## Reproduce
 
@@ -21,6 +22,8 @@ Falsification-first research on exact algorithms. Research records as of 2026-12
 - Incremental BCH decoding: `python3 screening/incremental_bm.py screening/incremental_bm_results.json` (authenticated `gh` required); see [screening note](screening/INCREMENTAL_BM.md).
 
 - Reference-row triangle aggregation: compile `screening/reference_join.cpp` or `screening/reference_order.cpp` with `g++ -O3 -march=native -std=c++20`; pipe the output of `python3 screening/reference_join_reproduce.py flights` or `stanford` to the executable (authenticated `gh` required). See [ordering ablation](screening/REFERENCE_ORDER.md).
+
+- PACK-PREFIX: `python3 screening/pack_prefix.py PATH.pack`; public controlled packs: `python3 screening/pack_public_history_reproduce.py --temp-root /path/to/temp` (authenticated `gh` required). See [proof and scope](screening/PACK_PREFIX.md).
 
 See [research notes](RESEARCH.md) and [recorded measurements](results.json). No raw repository contents or rating records are uploaded. Original ANCHOR-Δ V1–V7.2 logs and other versions were not recovered; only the V6 source and historical summary are included. No STAR original-vector experiment or SOTA comparison has been completed.
 
