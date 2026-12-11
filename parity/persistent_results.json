@@ -1,0 +1,147 @@
+{
+  "sources": [
+    {
+      "dataset": "flights",
+      "blob": "769a34f3d0442be8f356651463fe925ad8b3759d",
+      "records": 10000,
+      "categories": 2585
+    },
+    {
+      "dataset": "birdstrikes",
+      "blob": "1b8b190c9bc02ef7bcbfe5a8a70f61b1616d3f6c",
+      "records": 10000,
+      "categories": 679
+    },
+    {
+      "dataset": "flights200k",
+      "blob": "4722e02637cf5f38ad9ea5d1f48cae7872dce22d",
+      "records": 200000,
+      "categories": 61030
+    }
+  ],
+  "results": [
+    {
+      "dataset": "flights",
+      "metadata": {
+        "versions": 9745,
+        "features": 5888,
+        "events": 19474,
+        "long_queries": 10000,
+        "local_queries": 100000,
+        "direct_scan_checks": 100512
+      },
+      "measurements": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 2.14626,
+          "index_bytes": 7173056,
+          "long_ms": 0.245266,
+          "local_ms": 2.45629,
+          "equal": true
+        },
+        {
+          "method": "persistent_path_copy",
+          "build_ms": 1.62686,
+          "index_bytes": 2064276,
+          "nodes": 253162,
+          "long_ms": 183.301,
+          "local_ms": 123.224,
+          "equal": true
+        },
+        {
+          "method": "direct_local_scan",
+          "build_ms": 0,
+          "index_bytes": 29440,
+          "long_ms": null,
+          "local_ms": 2.46194,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "birdstrikes",
+      "metadata": {
+        "versions": 9745,
+        "features": 2335,
+        "events": 19274,
+        "long_queries": 10000,
+        "local_queries": 100000,
+        "direct_scan_checks": 100512
+      },
+      "measurements": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 0.888516,
+          "index_bytes": 2884816,
+          "long_ms": 0.138262,
+          "local_ms": 1.41767,
+          "equal": true
+        },
+        {
+          "method": "persistent_path_copy",
+          "build_ms": 1.38799,
+          "index_bytes": 1889284,
+          "nodes": 231288,
+          "long_ms": 75.8925,
+          "local_ms": 106.132,
+          "equal": true
+        },
+        {
+          "method": "direct_local_scan",
+          "build_ms": 0,
+          "index_bytes": 11675,
+          "long_ms": null,
+          "local_ms": 2.90496,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "flights200k",
+      "metadata": {
+        "versions": 199745,
+        "features": 127966,
+        "events": 399410,
+        "long_queries": 2000,
+        "local_queries": 100000,
+        "direct_scan_checks": 100512
+      },
+      "measurements": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 3.2246,
+          "index_bytes": 8384000,
+          "long_ms": 2.30618,
+          "local_ms": 113.24,
+          "equal": true
+        },
+        {
+          "method": "persistent_path_copy",
+          "build_ms": 77.4423,
+          "index_bytes": 55118740,
+          "nodes": 6789970,
+          "long_ms": 1960.99,
+          "local_ms": 714.095,
+          "equal": true
+        },
+        {
+          "method": "direct_local_scan",
+          "build_ms": 0,
+          "index_bytes": 639830,
+          "long_ms": null,
+          "local_ms": 4.74706,
+          "equal": true
+        }
+      ]
+    }
+  ],
+  "methodology": {
+    "compiler": "GCC 15.2; -O3 -march=native -std=c++20",
+    "host": "LEADER AMD Ryzen AI 9 H 365; single process and thread",
+    "queries": "10,000 random long intervals for the two small traces; 2,000 for the 127,966-feature trace; 100,000 local intervals of at most 32 checkpoints",
+    "timing": "median of three complete query passes; index construction timed separately; input, query and output buffers excluded",
+    "memory": "vector capacities for index and query scratch; excludes shared input, query/output buffers, stack, allocator metadata and process runtime",
+    "correctness": "all persistent and scan answers matched checkpoint reference; 100,512 direct scan checks per dataset",
+    "caveats": "synthetic query batches, sequential method order, three timing repetitions; screening results only"
+  }
+}
