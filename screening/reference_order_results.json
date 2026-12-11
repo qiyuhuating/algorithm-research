@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "dataset": "flights10k-route-graph",
+      "source": "vega/vega-datasets/data/flights-10k.json",
+      "blob": "769a34f3d0442be8f356651463fe925ad8b3759d",
+      "sha256": "27d210ac12331b65934961f0448515f20a9479524da85382bc7bef7469b4ae4e",
+      "vertices": 218,
+      "edges": 1490,
+      "triangles": 8756,
+      "build_ms": 0.492033,
+      "mark_ms": 0.004409,
+      "id_delta_ms": 0.007916,
+      "sorted_exact_ms": 0.01031,
+      "sorted_delta_ms": 0.008427,
+      "mark_visits": 14179,
+      "id_delta_visits": 14120,
+      "sorted_exact_visits": 13864,
+      "sorted_delta_visits": 13609,
+      "exact_reuse_rows": 51,
+      "all_reuse_rows": 60,
+      "nonidentical_delta_flips": 24,
+      "all_vertex_counts_equal": true
+    },
+    {
+      "dataset": "web-Stanford",
+      "source": "GregoryMorse/dyngraph/cfgs/web-Stanford.txt",
+      "blob": "070071b8f01403bb59a5dce585f1606c62f71581",
+      "sha256": "9d41477203ec369e7671a867c9ecd90cc663355e233b01dbd4666a1bc8defba6",
+      "vertices": 281903,
+      "edges": 1992636,
+      "triangles": 11329473,
+      "build_ms": 293.228,
+      "mark_ms": 45.5994,
+      "id_delta_ms": 71.291,
+      "sorted_exact_ms": 97.7113,
+      "sorted_delta_ms": 100.142,
+      "mark_visits": 14511485,
+      "id_delta_visits": 14508000,
+      "sorted_exact_visits": 9817259,
+      "sorted_delta_visits": 7081414,
+      "exact_reuse_rows": 111873,
+      "all_reuse_rows": 138120,
+      "nonidentical_delta_flips": 46540,
+      "all_vertex_counts_equal": true
+    }
+  ],
+  "scope": "Same two pinned undirected projections, degree orientation, all per-vertex counts matched. Five sequential kernel passes median. Sorting, exact-equality comparisons and reference-row merge are included in sorted method timings; common graph preparation excluded. Exact-only baseline uses the same sorted traversal and mark maintenance, but only reuses completely identical rows. Empty identical rows count as reuse but may save no visits."
+}
