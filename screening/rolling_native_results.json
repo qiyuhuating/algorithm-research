@@ -1,0 +1,82 @@
+{
+  "scope": "Native single-threaded; category IDs prepared, all algorithm-specific preprocessing included, output buffer preallocated; no file parsing or I/O; seven rotating rounds, two repetitions per round, median",
+  "compiler": "GCC -O3 -march=native -std=c++20",
+  "data_blobs": [
+    "d9221dc7cd477209bf87e680be3c881d8fee53cd",
+    "0f38b53bdc1c42c5e5d484f33b9d4d7b229e0e59"
+  ],
+  "results": [
+    {
+      "dataset": "flights",
+      "window": 64,
+      "versions": 1937,
+      "categories": 1242,
+      "pairs": 1875016,
+      "scalar_ms": 107.036,
+      "avx512_ms": 46.2279,
+      "delta_ms": 0.769726,
+      "row_ms": 2.27578,
+      "equal": true
+    },
+    {
+      "dataset": "flights",
+      "window": 256,
+      "versions": 1745,
+      "categories": 1242,
+      "pairs": 1521640,
+      "scalar_ms": 87.3285,
+      "avx512_ms": 37.4754,
+      "delta_ms": 0.646798,
+      "row_ms": 1.87839,
+      "equal": true
+    },
+    {
+      "dataset": "flights",
+      "window": 1024,
+      "versions": 977,
+      "categories": 1242,
+      "pairs": 476776,
+      "scalar_ms": 27.5087,
+      "avx512_ms": 11.9396,
+      "delta_ms": 0.245922,
+      "row_ms": 0.593167,
+      "equal": true
+    },
+    {
+      "dataset": "weather",
+      "window": 64,
+      "versions": 1398,
+      "categories": 5,
+      "pairs": 976503,
+      "scalar_ms": 2.62577,
+      "avx512_ms": 2.63153,
+      "delta_ms": 0.318199,
+      "row_ms": 2.00426,
+      "equal": true
+    },
+    {
+      "dataset": "weather",
+      "window": 256,
+      "versions": 1206,
+      "categories": 5,
+      "pairs": 726615,
+      "scalar_ms": 1.94733,
+      "avx512_ms": 1.95029,
+      "delta_ms": 0.248277,
+      "row_ms": 1.47858,
+      "equal": true
+    },
+    {
+      "dataset": "weather",
+      "window": 1024,
+      "versions": 438,
+      "categories": 5,
+      "pairs": 95703,
+      "scalar_ms": 0.256898,
+      "avx512_ms": 0.260084,
+      "delta_ms": 0.0409675,
+      "row_ms": 0.192521,
+      "equal": true
+    }
+  ]
+}
