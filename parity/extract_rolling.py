@@ -7,15 +7,19 @@ import json
 import subprocess
 import sys
 
-SOURCES = {"flights": "769a34f3d0442be8f356651463fe925ad8b3759d",
+SOURCES = {"flights200k": "4722e02637cf5f38ad9ea5d1f48cae7872dce22d","flights": "769a34f3d0442be8f356651463fe925ad8b3759d",
            "birdstrikes": "1b8b190c9bc02ef7bcbfe5a8a70f61b1616d3f6c"}
 
 def load(name, gh="gh"):
     sha = SOURCES[name]
-    obj = json.loads(subprocess.check_output([gh, "api", "repos/vega/vega-datasets/git/blobs/"+sha], timeout=30))
+    obj = json.loads(subprocess.check_output([gh, "api", "repos/vega/vega-datasets/git/blobs/"+sha], timeout=60))
     raw = base64.b64decode(obj["content"])
     if hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()!=sha:
         raise ValueError("data blob mismatch")
+    if name=="flights200k":
+        rows=json.loads(raw)
+        rows.sort(key=lambda x:x["time"])
+        return [(x["distance"],x["delay"]) for x in rows]
     if name=="flights":
         rows=json.loads(raw)
         rows.sort(key=lambda x:x["date"])
@@ -49,5 +53,5 @@ def encode(seq,w=256):
 
 if __name__=="__main__":
     if len(sys.argv) not in (2,3) or sys.argv[1] not in SOURCES:
-        raise SystemExit("usage: extract_rolling.py flights|birdstrikes [gh executable]")
+        raise SystemExit("usage: extract_rolling.py flights|birdstrikes|flights200k [gh executable]")
     print(encode(load(sys.argv[1],sys.argv[2] if len(sys.argv)==3 else "gh")),end="")

@@ -1,0 +1,287 @@
+{
+  "sources": [
+    {
+      "dataset": "flights",
+      "blob": "769a34f3d0442be8f356651463fe925ad8b3759d",
+      "records": 10000,
+      "categories": 2585,
+      "window": 256
+    },
+    {
+      "dataset": "birdstrikes",
+      "blob": "1b8b190c9bc02ef7bcbfe5a8a70f61b1616d3f6c",
+      "records": 10000,
+      "categories": 679,
+      "window": 256
+    },
+    {
+      "dataset": "flights200k",
+      "blob": "4722e02637cf5f38ad9ea5d1f48cae7872dce22d",
+      "records": 200000,
+      "categories": 61030,
+      "window": 256
+    }
+  ],
+  "roaring": {
+    "version": "v5.6.1",
+    "sha256": {
+      "roaring.c": "7bd1186b237b73786f0211e59ef8ad5c04803ca5905d726fdcf072df6d1769c8",
+      "roaring.h": "d5f9263fbd7199882d1156a98256428b3b7a1aba78a1fcdde16790fb7edf3c24"
+    }
+  },
+  "results": [
+    {
+      "dataset": "flights",
+      "metadata": {
+        "versions": 9745,
+        "features": 3345,
+        "events": 19474,
+        "queries_per_class": 100000,
+        "scan_oracle_checks": 512
+      },
+      "measurements": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 1.77973,
+          "resident_bytes": 4146736,
+          "build_peak_bytes": 4146736,
+          "long_ms": 1.61279,
+          "local_ms": 1.66956,
+          "equal": true
+        },
+        {
+          "method": "roaring_full",
+          "build_ms": 6.03367,
+          "resident_bytes": 9613256,
+          "build_peak_bytes": 9614136,
+          "long_ms": 27.9649,
+          "local_ms": 19.5963,
+          "equal": true
+        },
+        {
+          "method": "online_T2",
+          "build_ms": 0.339835,
+          "resident_bytes": 2785960,
+          "build_peak_bytes": 2911496,
+          "long_ms": 6.23003,
+          "local_ms": 6.12994,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T2",
+          "build_ms": 0.089039,
+          "resident_bytes": 2080048,
+          "build_peak_bytes": 2080048,
+          "long_ms": 2.51683,
+          "local_ms": 2.53041,
+          "equal": true
+        },
+        {
+          "method": "online_T4",
+          "build_ms": 0.750194,
+          "resident_bytes": 1940864,
+          "build_peak_bytes": 2083792,
+          "long_ms": 11.7637,
+          "local_ms": 11.4363,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T4",
+          "build_ms": 0.069471,
+          "resident_bytes": 1391472,
+          "build_peak_bytes": 1391472,
+          "long_ms": 2.85195,
+          "local_ms": 2.85053,
+          "equal": true
+        },
+        {
+          "method": "online_T8",
+          "build_ms": 1.95468,
+          "resident_bytes": 1047008,
+          "build_peak_bytes": 1217224,
+          "long_ms": 11.6998,
+          "local_ms": 11.4158,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T8",
+          "build_ms": 0.049384,
+          "resident_bytes": 840272,
+          "build_peak_bytes": 840272,
+          "long_ms": 3.319,
+          "local_ms": 3.23368,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "birdstrikes",
+      "metadata": {
+        "versions": 9745,
+        "features": 1678,
+        "events": 19274,
+        "queries_per_class": 100000,
+        "scan_oracle_checks": 512
+      },
+      "measurements": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 1.19817,
+          "resident_bytes": 2112336,
+          "build_peak_bytes": 2112336,
+          "long_ms": 1.02382,
+          "local_ms": 1.03363,
+          "equal": true
+        },
+        {
+          "method": "roaring_full",
+          "build_ms": 4.9638,
+          "resident_bytes": 6846360,
+          "build_peak_bytes": 6847032,
+          "long_ms": 21.0509,
+          "local_ms": 14.7991,
+          "equal": true
+        },
+        {
+          "method": "online_T2",
+          "build_ms": 0.203827,
+          "resident_bytes": 1607816,
+          "build_peak_bytes": 1667832,
+          "long_ms": 5.98405,
+          "local_ms": 5.88258,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T2",
+          "build_ms": 0.060324,
+          "resident_bytes": 1059584,
+          "build_peak_bytes": 1059584,
+          "long_ms": 1.80432,
+          "local_ms": 1.80152,
+          "equal": true
+        },
+        {
+          "method": "online_T4",
+          "build_ms": 0.364532,
+          "resident_bytes": 1301088,
+          "build_peak_bytes": 1368824,
+          "long_ms": 11.6443,
+          "local_ms": 11.2105,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T4",
+          "build_ms": 0.061266,
+          "resident_bytes": 1059584,
+          "build_peak_bytes": 1059584,
+          "long_ms": 1.78774,
+          "local_ms": 1.80944,
+          "equal": true
+        },
+        {
+          "method": "online_T8",
+          "build_ms": 0.803516,
+          "resident_bytes": 1003168,
+          "build_peak_bytes": 1079120,
+          "long_ms": 11.5064,
+          "local_ms": 11.147,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T8",
+          "build_ms": 0.04712,
+          "resident_bytes": 708800,
+          "build_peak_bytes": 708800,
+          "long_ms": 2.12138,
+          "local_ms": 2.13457,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "flights200k",
+      "metadata": {
+        "versions": 199745,
+        "features": 67115,
+        "events": 399410,
+        "queries_per_class": 100000,
+        "scan_oracle_checks": 512
+      },
+      "measurements": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 4.25047,
+          "resident_bytes": 8661440,
+          "build_peak_bytes": 8661440,
+          "long_ms": 74.0998,
+          "local_ms": 63.0775,
+          "equal": true
+        },
+        {
+          "method": "roaring_full",
+          "build_ms": 192.004,
+          "resident_bytes": 224615640,
+          "build_peak_bytes": 224616504,
+          "long_ms": 68.5389,
+          "local_ms": 62.4677,
+          "equal": true
+        },
+        {
+          "method": "online_T2",
+          "build_ms": 5.43715,
+          "resident_bytes": 11175640,
+          "build_peak_bytes": 13854872,
+          "long_ms": 81.8087,
+          "local_ms": 75.4894,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T2",
+          "build_ms": 0.79017,
+          "resident_bytes": 11169776,
+          "build_peak_bytes": 11169776,
+          "long_ms": 68.6854,
+          "local_ms": 58.7633,
+          "equal": true
+        },
+        {
+          "method": "online_T4",
+          "build_ms": 13.6286,
+          "resident_bytes": 11418656,
+          "build_peak_bytes": 14380192,
+          "long_ms": 89.3101,
+          "local_ms": 79.9035,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T4",
+          "build_ms": 0.898426,
+          "resident_bytes": 11379568,
+          "build_peak_bytes": 11379568,
+          "long_ms": 68.382,
+          "local_ms": 62.3392,
+          "equal": true
+        },
+        {
+          "method": "online_T8",
+          "build_ms": 35.5107,
+          "resident_bytes": 11946992,
+          "build_peak_bytes": 15320304,
+          "long_ms": 76.8652,
+          "local_ms": 71.7845,
+          "equal": true
+        },
+        {
+          "method": "checkpoint_match_T8",
+          "build_ms": 0.920037,
+          "resident_bytes": 11925056,
+          "build_peak_bytes": 11925056,
+          "long_ms": 68.1171,
+          "local_ms": 58.8382,
+          "equal": true
+        }
+      ]
+    }
+  ],
+  "scope": "Online index build and query separately; 5 query rounds median, 100000 per locality class; queries generated before build but not passed to index; output and prepared events shared/excluded; glibc usable-size allocation accounting on C++ and CRoaring hooks, includes retained scratch, excludes stack and allocator metadata; build timed with tracking enabled, query tracking disabled; build single sample; sequential method order; equal answers to checkpoint reference, 512 direct scans per dataset; 8 MiB cap is bitmap only; matched checkpoint budget approximate, actual bytes reported."
+}
