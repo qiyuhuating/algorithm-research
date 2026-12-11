@@ -1,0 +1,283 @@
+{
+  "source_commit": "f36fb9c2e4edd9a3d93f60114619af2042eaf7a1",
+  "encoder": "parity/extract_rolling.py, threshold of entering category after increment",
+  "results": [
+    {
+      "dataset": "flights",
+      "blob": "769a34f3d0442be8f356651463fe925ad8b3759d",
+      "records": 10000,
+      "versions": 9745,
+      "features": 3345,
+      "events": 19474,
+      "independent_histogram_checks": 512,
+      "persistent": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 1.26718,
+          "index_bytes": 4132304,
+          "long_ms": 0.168353,
+          "local_ms": 1.73778,
+          "equal": true
+        },
+        {
+          "method": "persistent_path_copy",
+          "build_ms": 1.54528,
+          "index_bytes": 1908484,
+          "nodes": 233688,
+          "long_ms": 92.6108,
+          "local_ms": 114.729,
+          "equal": true
+        },
+        {
+          "method": "direct_local_scan",
+          "build_ms": 0,
+          "index_bytes": 16725,
+          "long_ms": null,
+          "local_ms": 2.64397,
+          "equal": true
+        },
+        {
+          "versions": 9745,
+          "features": 3345,
+          "events": 19474,
+          "long_queries": 10000,
+          "local_queries": 100000,
+          "direct_scan_checks": 100512
+        }
+      ],
+      "event_blocks": [
+        {
+          "method": "version_checkpoint",
+          "bytes": 4132304,
+          "long_ms": 0.155017,
+          "local_ms": 1.58717
+        },
+        {
+          "factor": 1,
+          "block": 53,
+          "scan_threshold": 159,
+          "build_ms": 0.110849,
+          "bytes": 173181,
+          "long_ms": 0.714534,
+          "local_ms": 2.63884,
+          "equal": true
+        },
+        {
+          "factor": 2,
+          "block": 27,
+          "scan_threshold": 107,
+          "build_ms": 0.110027,
+          "bytes": 323277,
+          "long_ms": 0.481613,
+          "local_ms": 2.65072,
+          "equal": true
+        },
+        {
+          "factor": 4,
+          "block": 14,
+          "scan_threshold": 81,
+          "build_ms": 0.247881,
+          "bytes": 607357,
+          "long_ms": 0.32837,
+          "local_ms": 2.6856,
+          "equal": true
+        },
+        {
+          "factor": 8,
+          "block": 7,
+          "scan_threshold": 67,
+          "build_ms": 0.380554,
+          "bytes": 1197141,
+          "long_ms": 0.266929,
+          "local_ms": 2.66556,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "birdstrikes",
+      "blob": "1b8b190c9bc02ef7bcbfe5a8a70f61b1616d3f6c",
+      "records": 10000,
+      "versions": 9745,
+      "features": 1678,
+      "events": 19274,
+      "independent_histogram_checks": 512,
+      "persistent": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 0.650998,
+          "index_bytes": 2105136,
+          "long_ms": 0.110789,
+          "local_ms": 1.12839,
+          "equal": true
+        },
+        {
+          "method": "persistent_path_copy",
+          "build_ms": 1.37273,
+          "index_bytes": 1735092,
+          "nodes": 212014,
+          "long_ms": 52.5934,
+          "local_ms": 97.8423,
+          "equal": true
+        },
+        {
+          "method": "direct_local_scan",
+          "build_ms": 0,
+          "index_bytes": 8390,
+          "long_ms": null,
+          "local_ms": 4.17453,
+          "equal": true
+        },
+        {
+          "versions": 9745,
+          "features": 1678,
+          "events": 19274,
+          "long_queries": 10000,
+          "local_queries": 100000,
+          "direct_scan_checks": 100512
+        }
+      ],
+      "event_blocks": [
+        {
+          "method": "version_checkpoint",
+          "bytes": 2105136,
+          "long_ms": 0.106531,
+          "local_ms": 1.10386
+        },
+        {
+          "factor": 1,
+          "block": 27,
+          "scan_threshold": 81,
+          "build_ms": 0.121851,
+          "bytes": 162830,
+          "long_ms": 0.474158,
+          "local_ms": 4.17148,
+          "equal": true
+        },
+        {
+          "factor": 2,
+          "block": 14,
+          "scan_threshold": 55,
+          "build_ms": 0.120339,
+          "bytes": 306038,
+          "long_ms": 0.3086,
+          "local_ms": 3.62064,
+          "equal": true
+        },
+        {
+          "factor": 4,
+          "block": 7,
+          "scan_threshold": 41,
+          "build_ms": 0.259604,
+          "bytes": 603470,
+          "long_ms": 0.240887,
+          "local_ms": 2.87254,
+          "equal": true
+        },
+        {
+          "factor": 8,
+          "block": 4,
+          "scan_threshold": 35,
+          "build_ms": 0.366606,
+          "bytes": 1049510,
+          "long_ms": 0.164796,
+          "local_ms": 2.37569,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "flights200k",
+      "blob": "4722e02637cf5f38ad9ea5d1f48cae7872dce22d",
+      "records": 200000,
+      "versions": 199745,
+      "features": 67115,
+      "events": 399410,
+      "independent_histogram_checks": 512,
+      "persistent": [
+        {
+          "method": "checkpoint_8MiB",
+          "build_ms": 3.30799,
+          "index_bytes": 8392000,
+          "long_ms": 1.30513,
+          "local_ms": 60.9385,
+          "equal": true
+        },
+        {
+          "method": "persistent_path_copy",
+          "build_ms": 69.2527,
+          "index_bytes": 55118740,
+          "nodes": 6789970,
+          "long_ms": 474.488,
+          "local_ms": 594.882,
+          "equal": true
+        },
+        {
+          "method": "direct_local_scan",
+          "build_ms": 0,
+          "index_bytes": 335575,
+          "long_ms": null,
+          "local_ms": 4.26905,
+          "equal": true
+        },
+        {
+          "versions": 199745,
+          "features": 67115,
+          "events": 399410,
+          "long_queries": 2000,
+          "local_queries": 100000,
+          "direct_scan_checks": 100512
+        }
+      ],
+      "event_blocks": [
+        {
+          "method": "version_checkpoint",
+          "bytes": 8392000,
+          "long_ms": 1.27964,
+          "local_ms": 61.3637
+        },
+        {
+          "factor": 1,
+          "block": 1049,
+          "scan_threshold": 3147,
+          "build_ms": 2.13695,
+          "bytes": 3541319,
+          "long_ms": 2.29934,
+          "local_ms": 4.03178,
+          "equal": true
+        },
+        {
+          "factor": 2,
+          "block": 525,
+          "scan_threshold": 2099,
+          "build_ms": 3.04837,
+          "bytes": 6730279,
+          "long_ms": 1.41847,
+          "local_ms": 4.05136,
+          "equal": true
+        },
+        {
+          "factor": 4,
+          "block": 263,
+          "scan_threshold": 1575,
+          "build_ms": 5.86795,
+          "bytes": 13091415,
+          "long_ms": 1.1614,
+          "local_ms": 4.04889,
+          "equal": true
+        },
+        {
+          "factor": 8,
+          "block": 132,
+          "scan_threshold": 1313,
+          "build_ms": 9.43119,
+          "bytes": 25738159,
+          "long_ms": 1.38527,
+          "local_ms": 4.0412,
+          "equal": true
+        }
+      ]
+    }
+  ],
+  "scope": "Re-run of the committed native binaries with correct rolling L1 event encoding; 512 independent direct histogram checks per dataset; native benchmark protocols unchanged; vector-capacity bytes, not RSS; three sequential timing passes; synthetic queries, not production logs. Previous persistent_results.json and event_blocks_results.json used a temporary encoder with an incorrect incoming threshold and are superseded for rolling L1 claims."
+}
