@@ -1,0 +1,183 @@
+{
+  "sources": [
+    {
+      "dataset": "flights",
+      "blob": "769a34f3d0442be8f356651463fe925ad8b3759d",
+      "records": 10000
+    },
+    {
+      "dataset": "birdstrikes",
+      "blob": "1b8b190c9bc02ef7bcbfe5a8a70f61b1616d3f6c",
+      "records": 10000
+    },
+    {
+      "dataset": "flights200k",
+      "blob": "4722e02637cf5f38ad9ea5d1f48cae7872dce22d",
+      "records": 200000
+    }
+  ],
+  "results": [
+    {
+      "dataset": "flights",
+      "measurements": [
+        {
+          "method": "version_checkpoint",
+          "bytes": 7173056,
+          "long_ms": 0.234294,
+          "local_ms": 2.46605
+        },
+        {
+          "factor": 1,
+          "block": 92,
+          "scan_threshold": 276,
+          "build_ms": 0.233403,
+          "bytes": 186208,
+          "long_ms": 1.08408,
+          "local_ms": 2.5414,
+          "equal": true
+        },
+        {
+          "factor": 2,
+          "block": 46,
+          "scan_threshold": 184,
+          "build_ms": 0.237531,
+          "bytes": 342240,
+          "long_ms": 0.676835,
+          "local_ms": 2.58253,
+          "equal": true
+        },
+        {
+          "factor": 4,
+          "block": 23,
+          "scan_threshold": 138,
+          "build_ms": 0.641627,
+          "bytes": 653568,
+          "long_ms": 0.477926,
+          "local_ms": 2.57657,
+          "equal": true
+        },
+        {
+          "factor": 8,
+          "block": 12,
+          "scan_threshold": 116,
+          "build_ms": 0.630286,
+          "bytes": 1224704,
+          "long_ms": 0.370954,
+          "local_ms": 2.53249,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "birdstrikes",
+      "measurements": [
+        {
+          "method": "version_checkpoint",
+          "bytes": 2884816,
+          "long_ms": 0.139725,
+          "local_ms": 1.41137
+        },
+        {
+          "factor": 1,
+          "block": 37,
+          "scan_threshold": 111,
+          "build_ms": 0.107895,
+          "bytes": 166187,
+          "long_ms": 0.552248,
+          "local_ms": 2.90552,
+          "equal": true
+        },
+        {
+          "factor": 2,
+          "block": 19,
+          "scan_threshold": 75,
+          "build_ms": 0.111091,
+          "bytes": 312411,
+          "long_ms": 0.369371,
+          "local_ms": 2.91601,
+          "equal": true
+        },
+        {
+          "factor": 4,
+          "block": 10,
+          "scan_threshold": 57,
+          "build_ms": 0.229575,
+          "bytes": 582659,
+          "long_ms": 0.250836,
+          "local_ms": 2.75669,
+          "equal": true
+        },
+        {
+          "factor": 8,
+          "block": 5,
+          "scan_threshold": 47,
+          "build_ms": 0.387225,
+          "bytes": 1153051,
+          "long_ms": 0.235076,
+          "local_ms": 2.49461,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "dataset": "flights200k",
+      "measurements": [
+        {
+          "method": "version_checkpoint",
+          "bytes": 8384000,
+          "long_ms": 2.28734,
+          "local_ms": 107.071
+        },
+        {
+          "factor": 1,
+          "block": 2000,
+          "scan_threshold": 6000,
+          "build_ms": 3.97787,
+          "bytes": 3855830,
+          "long_ms": 4.80168,
+          "local_ms": 4.14667,
+          "equal": true
+        },
+        {
+          "factor": 2,
+          "block": 1000,
+          "scan_threshold": 4000,
+          "build_ms": 4.4391,
+          "bytes": 7055830,
+          "long_ms": 2.71652,
+          "local_ms": 4.10858,
+          "equal": true
+        },
+        {
+          "factor": 4,
+          "block": 500,
+          "scan_threshold": 3000,
+          "build_ms": 7.7601,
+          "bytes": 13439830,
+          "long_ms": 2.31751,
+          "local_ms": 4.11575,
+          "equal": true
+        },
+        {
+          "factor": 8,
+          "block": 250,
+          "scan_threshold": 2500,
+          "build_ms": 14.3722,
+          "bytes": 26223830,
+          "long_ms": 2.31636,
+          "local_ms": 4.09664,
+          "equal": true
+        }
+      ]
+    }
+  ],
+  "methodology": {
+    "host": "LEADER AMD Ryzen AI 9 H 365; single thread",
+    "compiler": "GCC 15.2, -O3 -march=native -std=c++20",
+    "queries": "10,000 random long queries on small traces, 2,000 on large trace; 100,000 local queries of at most 32 checkpoint steps",
+    "timing": "median of 3 complete query passes; construction measured separately; shared input and query/output arrays excluded",
+    "memory": "bitmap, scratch, stamp and parity vector capacities; excludes shared inputs, queries, outputs, stack and allocator metadata",
+    "correctness": "every tested hybrid query exactly matched the version-checkpoint reference",
+    "caveat": "synthetic queries, sequential method order and three timing repetitions; exploratory measurements only"
+  }
+}
