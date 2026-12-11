@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "dataset": "flights10k-route-graph",
+      "source": "vega/vega-datasets/data/flights-10k.json",
+      "blob": "769a34f3d0442be8f356651463fe925ad8b3759d",
+      "sha256": "27d210ac12331b65934961f0448515f20a9479524da85382bc7bef7469b4ae4e",
+      "vertices": 218,
+      "edges": 1490,
+      "triangles": 8756,
+      "build_ms": 0.487765,
+      "intersection_ms": 0.023527,
+      "mark_ms": 0.004499,
+      "delta_ms": 0.008357,
+      "mark_neighbor_visits": 14179,
+      "delta_neighbor_visits": 14120,
+      "delta_rows": 1,
+      "delta_flips": 2,
+      "row_merge_input_entries": 2980,
+      "all_vertex_counts_equal": true
+    },
+    {
+      "dataset": "web-Stanford",
+      "source": "GregoryMorse/dyngraph/cfgs/web-Stanford.txt",
+      "blob": "070071b8f01403bb59a5dce585f1606c62f71581",
+      "sha256": "9d41477203ec369e7671a867c9ecd90cc663355e233b01dbd4666a1bc8defba6",
+      "vertices": 281903,
+      "edges": 1992636,
+      "triangles": 11329473,
+      "build_ms": 300.781,
+      "intersection_ms": 116.887,
+      "mark_ms": 48.7846,
+      "delta_ms": 67.8534,
+      "mark_neighbor_visits": 14511485,
+      "delta_neighbor_visits": 14508000,
+      "delta_rows": 80,
+      "delta_flips": 37,
+      "row_merge_input_entries": 3985267,
+      "all_vertex_counts_equal": true
+    }
+  ],
+  "errors": [],
+  "compiler": "GCC -O3 -march=native -std=c++20",
+  "scope": "Undirected simple graph projection, degree-then-ID orientation. Native single-threaded kernel medians of 5 sequential passes; common adjacency build separately timed; each method includes its scratch allocation and initialization. Vertex IDs sorted in original label order. No SOTA comparison; no SIMD or graph-library baseline. All per-vertex counts compared across three methods; two small hand-known controls."
+}
